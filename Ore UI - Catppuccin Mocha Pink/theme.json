@@ -1,0 +1,30 @@
+{
+    "name": "Ore UI - Catppuccin Mocha Pink",
+    "qssFilePath": "themeStyle.css",
+    "widgets": "Fusion",
+    "colors": {
+        "WindowText": "#cdd6f4",
+        "Base": "#1e1e2e",
+        "AlternateBase": "#313244",
+        "Text": "#cdd6f4",
+        "ToolTipBase": "#45475a",
+        "ToolTipText": "#cdd6f4",
+        "Button": "#45475a",
+        "ButtonText": "#cdd6f4",
+        "BrightText": "#f38ba8",
+        "Highlight": "#f5c2e7",
+        "HighlightedText": "#1e1e2e",
+        "Link": "#89b4fa",
+        "fadeAmount": 0.5,
+        "fadeColor": "#585b70"
+    },
+    "logColors": {
+        "Message": "#cdd6f4",
+        "Launcher": "#cba6f7",
+        "Debug": "#a6e3a1",
+        "Warning": "#f9e2af",
+        "Error": "#f38ba8",
+        "Fatal": "#eba0ac",
+        "FatalHighlight": "#11111b"
+    }
+}

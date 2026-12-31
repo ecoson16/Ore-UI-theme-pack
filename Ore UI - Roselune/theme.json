@@ -4,27 +4,27 @@
     "widgets": "Fusion",
     "colors": {
         "WindowText": "#E9DFE8",
-        "Base": "#1F1923",
-        "AlternateBase": "#28212C",
+        "Base": "#18121C",
+        "AlternateBase": "#211A25",
         "Text": "#E9DFE8",
-        "ToolTipBase": "#302837",
+        "ToolTipBase": "#29212F",
         "ToolTipText": "#E9DFE8",
-        "Button": "#302837",
+        "Button": "#29212F",
         "ButtonText": "#E9DFE8",
-        "BrightText": "#E18F9C",
-        "Highlight": "#EA73AD",
+        "BrightText": "#EF867F",
+        "Highlight": "#6E3451",
         "HighlightedText": "#E9DFE8",
-        "Link": "#EF8DBA",
+        "Link": "#EA73AD",
         "fadeAmount": 0.5,
-        "fadeColor": "#403647"
+        "fadeColor": "#362C3C"
     },
     "logColors": {
-        "Message": "#E9DFE8",
-        "Launcher": "#B9A8D1",
+        "Message": "#CDBFCE",
+        "Launcher": "#AD91AD",
         "Debug": "#A8C9B5",
         "Warning": "#DEC18D",
-        "Error": "#E18F9C",
-        "Fatal": "#B86A90",
-        "FatalHighlight": "#1F1923"
+        "Error": "#EF867F",
+        "Fatal": "#EF867F",
+        "FatalHighlight": "#18121C"
     }
 }
